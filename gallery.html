@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Archives</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="film-grain"></div>
+    <div id="page-transition"></div>
+
+    <div class="music-player">
+      <div class="player-visual">
+        <img
+          src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzB0cWN4ZzJuZDB2dGswOWwweHh4Nnh4NmZ0aXN0MjQxdXcwaWNuMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nSiNho356rXH2/giphy.gif"
+          alt="Playing Tape"
+        />
+      </div>
+      <div class="player-info">
+        <span>NOW PLAYING</span>
+        <marquee>Track 01: You & Me - Forever</marquee>
+      </div>
+      <button id="play-btn">▶ PLAY</button>
+      <audio id="bg-music" loop src="asset/music.mp3"></audio>
+    </div>
+
+    <div id="app-content">
+      <nav class="retro-nav">
+        <a href="index.html" class="nav-btn" data-nav>01. INTRO</a>
+        <button class="nav-btn active">02. ARCHIVES</button>
+        <a href="letter.html" class="nav-btn" data-nav>03. THE QUESTION</a>
+      </nav>
+
+      <section class="page active">
+        <div class="container">
+          <div class="header-box reveal">
+            <h2>TRACKLIST</h2>
+            <p>Select a track to pull out the memory.</p>
+          </div>
+
+          <div class="tracklist-container reveal">
+            <div
+              class="track-sleeve"
+              data-img="asset/1.jpg"
+              data-note="Entah gimana ceritanya, aku sadar duniaku bakal berubah jadi jauh lebih baik karena ada kamu, meng."
+            >
+              <div class="sleeve-cover">TRACK 01 // US TO INFINITY</div>
+              <img src="asset/1.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+            <div
+              class="track-sleeve"
+              data-img="asset/2.jpg"
+              data-note="Habisin waktu bareng kamu itu candu, sayang. Kalau bisa, aku mau lihat tawamu setiap hari sampai kita keriput nanti."
+            >
+              <div class="sleeve-cover">TRACK 02 // FAVORITE TIME</div>
+              <img src="asset/2.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+            <div
+              class="track-sleeve"
+              data-img="asset/3.jpg"
+              data-note="Dunia di luar sana boleh kacau, tapi asalkan ada kamu di sebelahku, semuanya bakal baik-baik aja, sayangku."
+            >
+              <div class="sleeve-cover">TRACK 03 // SAFE PLACE</div>
+              <img src="asset/3.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+            <div
+              class="track-sleeve"
+              data-img="asset/4.jpg"
+              data-note="Kita mungkin berantakan, tapi kita berantakan sama-sama. That's my favorite kind of chaos. You are my favorite, meng."
+            >
+              <div class="sleeve-cover">TRACK 04 // PERFECT CHAOS</div>
+              <img src="asset/4.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+            <div
+              class="track-sleeve"
+              data-img="asset/5.jpg"
+              data-note="Gak pernah nyangka bisa se-klik ini sama seseorang. You just get me, sayang. Makasih ya."
+            >
+              <div class="sleeve-cover">TRACK 05 // UNSTOPPABLE</div>
+              <img src="asset/5.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+            <div
+              class="track-sleeve"
+              data-img="asset/6.jpg"
+              data-note="Setiap hari yang dilewatin bareng kamu selalu jadi hari favoritku. I love spending time with you, meng."
+            >
+              <div class="sleeve-cover">TRACK 06 // UNFORGETABLE DAYS</div>
+              <img src="asset/6.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+            <div
+              class="track-sleeve"
+              data-img="asset/7.jpg"
+              data-note="Ngelakuin hal-hal paling bodoh sekalipun rasanya seru kalau itu bareng kamu, sayang."
+            >
+              <div class="sleeve-cover">TRACK 07 // PARTNERS IN CRIME</div>
+              <img src="asset/7.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+            <div
+              class="track-sleeve"
+              data-img="asset/8.jpg"
+              data-note="Semua hal tentang kita, aku simpan baik-baik. Selalu. You're the best thing that ever happened to me, meng."
+            >
+              <div class="sleeve-cover">TRACK 08 // ALWAYS</div>
+              <img src="asset/8.jpg" alt="Memory" class="sleeve-record" />
+            </div>
+          </div>
+
+          <div id="lightbox" class="lightbox">
+            <button id="close-lightbox">✖ CLOSE</button>
+            <div class="lightbox-content">
+              <img id="lb-img" src="" alt="Expanded Memory" />
+              <div class="torn-paper-note">
+                <p id="lb-note" class="handwriting"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-3 reveal">
+            <a
+              href="letter.html"
+              class="action-btn"
+              data-nav
+              style="display: inline-block; text-decoration: none"
+              >PLAY FINAL TRACK ➔</a
+            >
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

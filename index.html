@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Archive - Vol. 1</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="film-grain"></div>
+    <div id="page-transition"></div>
+
+    <div class="music-player">
+      <div class="player-visual">
+        <img
+          src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzB0cWN4ZzJuZDB2dGswOWwweHh4Nnh4NmZ0aXN0MjQxdXcwaWNuMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nSiNho356rXH2/giphy.gif"
+          alt="Playing Tape"
+        />
+      </div>
+      <div class="player-info">
+        <span>NOW PLAYING</span>
+        <marquee>Track 01: You & Me - Forever</marquee>
+      </div>
+      <button id="play-btn">▶ PLAY</button>
+      <audio id="bg-music" loop src="asset/music.mp3"></audio>
+    </div>
+
+    <div id="app-content">
+      <nav class="retro-nav">
+        <button class="nav-btn active">01. INTRO</button>
+        <a href="gallery.html" class="nav-btn" data-nav>02. ARCHIVES</a>
+        <a href="letter.html" class="nav-btn" data-nav>03. THE QUESTION</a>
+      </nav>
+
+      <section class="page active">
+        <div class="container layout-center">
+          <h1 class="grunge-title reveal">MIXTAPE<br /><span>OF US</span></h1>
+
+          <div class="typewriter-box mt-3 reveal">
+            <p>
+              Beberapa lagu tidak pernah usang meskipun diputar ribuan kali.
+            </p>
+            <p>Sama seperti perasaanku ke kamu.</p>
+            <br />
+            <p>
+              Terima kasih udah jadi melodi paling indah di tengah berisiknya
+              dunia ini. Ini bukan sekadar website, ini adalah arsip kecil
+              tentang kita.
+            </p>
+          </div>
+
+          <div class="gif-frame-wrap reveal mt-3">
+            <div class="gif-polaroid">
+              <img
+                src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExODZianJqcjJmdjVzY3VkMjZzeGl0anZmdTMzZ2t3dDM5amNnbDMyNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OYgElF5eLY4gGihQvu/giphy.gif"
+                alt="I Love You Tape"
+              />
+              <span class="gif-polaroid-caption">our mixtape.</span>
+            </div>
+          </div>
+          <br />
+          <a
+            href="gallery.html"
+            class="action-btn mt-3 reveal"
+            data-nav
+            style="display: inline-block; text-decoration: none"
+            >BROWSE THE ARCHIVES ➔</a
+          >
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

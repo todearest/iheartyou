@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Question</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="film-grain"></div>
+    <div id="page-transition"></div>
+
+    <div class="music-player">
+      <div class="player-visual">
+        <img
+          src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzB0cWN4ZzJuZDB2dGswOWwweHh4Nnh4NmZ0aXN0MjQxdXcwaWNuMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nSiNho356rXH2/giphy.gif"
+          alt="Playing Tape"
+        />
+      </div>
+      <div class="player-info">
+        <span>NOW PLAYING</span>
+        <marquee>Track 01: You & Me - Forever</marquee>
+      </div>
+      <button id="play-btn">▶ PLAY</button>
+      <audio id="bg-music" loop src="asset/music.mp3"></audio>
+    </div>
+
+    <div id="app-content">
+      <nav class="retro-nav">
+        <a href="index.html" class="nav-btn" data-nav>01. INTRO</a>
+        <a href="gallery.html" class="nav-btn" data-nav>02. ARCHIVES</a>
+        <button class="nav-btn active">03. THE QUESTION</button>
+      </nav>
+
+      <section class="page active">
+        <div class="container">
+          <div class="zine-layout">
+            <div class="zine-left">
+              <h2 class="grunge-title small reveal">WORLD FAVORITE.</h2>
+              <div class="photo-rip-frame reveal">
+                <img src="asset/9.jpg" alt="You 1" />
+              </div>
+              <div
+                class="photo-rip-frame rotate reveal"
+                style="margin-top: 20px"
+              >
+                <img src="asset/10.jpg" alt="You 2" />
+              </div>
+            </div>
+
+            <div class="zine-right">
+              <div class="typewriter-box reveal" id="typewriter-box">
+                <div id="tw-source" style="display: none">
+                  <p>Thank you for staying beside me, meng.</p>
+                  <p>
+                    Makasih karena selama ini kamu masih milih buat tetap ada.
+                    Padahal kita sama-sama tau, jalan kita gak selalu mulus.
+                    Dari banyaknya hal yang bisa aja buat kita jauh. Nyatanya
+                    kamu masih di sini. Kita masih di sini.
+                  </p>
+                  <p>
+                    Maaf ya kalau aku belum selalu jadi orang yang bisa selalu
+                    ngebuat kamu bahagia. Kadang aku kurang peka, mungkin bikin
+                    kamu sedih, kadang bikin kamu kesel.
+                  </p>
+                  <p>
+                    Tapi meng, aku mau kamu tau betapa bersyukurnya aku punya
+                    kamu. Kamu itu luar biasa. Caramu ngeliat dunia, caramu
+                    ketawa, pesonamu, bahkan caramu marah sekalipun, semuanya
+                    bikin aku makin jatuh cinta. Ngeliat senyum kamu selalu
+                    berhasil bikin duniaku yang berantakan jadi masuk akal lagi.
+                  </p>
+                  <p>
+                    Kamu lebih dari sekadar lirik lagu cinta yang didengar
+                    orang. kamu nyata, dan kamu adalah hal terindah yang pernah
+                    mampir di hidupku. Aku pengen terus putar melodi ini sama
+                    kamu, ngelewatin semua hal bareng-bareng.
+                  </p>
+                  <p>
+                    Besok, lusa, bulan depan, tahun depan, bahkan dekade-dekade
+                    berikutnya... Ayo kita bareng terus ya, sayang. Ayo terus
+                    cerita hal-hal yang gak penting, terus terusan saling
+                    ganggu, terus ketawa karena hal random, dan terus saling
+                    pilih satu sama lain apapun keadaannya. Kalau nanti ada hari
+                    di mana kita sama-sama capek, jangan buru-buru lepasin aku
+                    ya, meng. Ingetin aku kenapa kita bertahan sampai sejauh
+                    ini.
+                  </p>
+                  <p>
+                    Sayang, beribu makasih mau aku ucapin. Karena Kamu udah jadi
+                    bagian paling indah di hidupku.
+                  </p>
+                  <p
+                    class="handwriting"
+                    style="
+                      font-size: 2.2rem;
+                      transform: rotate(-2deg);
+                      display: block;
+                      margin-top: 12px;
+                    "
+                  >
+                    I love you so much, meng. Unconditionally.
+                  </p>
+                </div>
+                <div id="tw-output"></div>
+              </div>
+
+              <div class="gif-frame-wrap reveal">
+                <div class="gif-polaroid">
+                  <img
+                    src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MnFxdmd5aW8xczRjcTBmMXo1NnR4dDRhMjdwb3lhM2poeDhseGliZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TKwEqoegpKQhAeTEM2/giphy.gif"
+                    alt="I Love You"
+                  />
+                  <span class="gif-polaroid-caption"
+                    >I'll always be there for you.</span
+                  >
+                </div>
+              </div>
+
+              <div class="climax-box mt-3 reveal">
+                <img class="gif-bg" src="asset/11.jpg" alt="Purple Retro" />
+                <div class="climax-content">
+                  <h3>Spend forever with me?</h3>
+                  <div class="interactive-btns">
+                    <button class="action-btn primary" id="btn-yes">
+                      YES, ALWAYS.
+                    </button>
+                    <button class="action-btn secondary" id="btn-no">
+                      Umm...
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="yes-modal">
+        <div class="yes-modal-box">
+          <div class="yes-media-row">
+            <img src="asset/2.jpg" alt="Us" />
+            <img src="asset/1.jpg" alt="celebrate" />
+          </div>
+          <div class="yes-modal-body">
+            <div class="yes-modal-title">IT'S OFFICIAL. 🖤</div>
+            <p class="yes-modal-text">
+              Ini bukan cuma jawaban. Ini adalah janji.<br />
+              Kamu baru aja milih buat jadi bagian dari cerita paling panjang
+              dan paling indah yang akan kita tulis bareng.<br /><br />
+              Dari sekarang sampai nanti, aku bakal selalu ada di sini. Di
+              sebelah kamu. Apapun yang terjadi.
+            </p>
+            <span class="yes-modal-sign"
+              >makasih, sayang. for always choosing me. 🤍</span
+            >
+            <button class="yes-modal-close" id="yes-modal-close">
+              CLOSE ✕
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
